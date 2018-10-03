@@ -1,7 +1,7 @@
 # Environment
-**Need PHP version: ** php≥7.0  
-**Need PHP ext: ** `PDO`, `pdo_mysql`, `curl`, `date`  
-*Make sure `setup.php` can wrie in this folder and can create called `setup.lock` file  
+**Need PHP version:** PHP≥7.0  
+**Need PHP ext:** `PDO`, `pdo_mysql`, `curl`, `date`  
+*Make sure `setup.php` can wrie in this folder and can create called `setup.lock` file*  
 
 # Start setup
 **Step1** Open `config.php` and set database and CoinHive settings.  
