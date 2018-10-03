@@ -1,6 +1,7 @@
 # Environment
 **Need PHP version:** PHP≥7.0  
 **Need PHP ext:** `PDO`, `pdo_mysql`, `curl`, `date`  
+**Need Database:** `MariaDB(≥5.5.59)` or `MySQL(≥5.5)`  
 *Make sure `setup.php` can wrie in this folder and can create called `setup.lock` file*  
 
 # Start setup
